@@ -52,6 +52,10 @@ const requiredPatterns = [
 for (const [label, pattern] of requiredPatterns) {
   if (!pattern.test(php)) failures.push(`Missing pattern: ${label}`);
 }
+const bookingTemplate = readFileSync(join(root, 'theme/mo-booking-theme/templates/page-booking.html'), 'utf8');
+if (bookingTemplate.includes('wp:mo-booking/booking-form') && bookingTemplate.includes('wp:post-content')) {
+  failures.push('Booking template must not hard-code the booking form and render post content (duplicate form)');
+}
 if (/echo\s+\$_(GET|POST|REQUEST|SERVER)/.test(php)) failures.push('Unsafe direct echo of superglobal found');
 if (/jquery/i.test(readFileSync(join(root, 'plugin/mo-booking-dashboard/assets/js/booking.js'), 'utf8'))) {
   failures.push('Booking JS must not depend on jQuery');
