@@ -1,0 +1,6 @@
+# MO Booking Dashboard translation template
+# Generate/update with: wp i18n make-pot plugin/mo-booking-dashboard plugin/mo-booking-dashboard/languages/mo-booking-dashboard.pot
+msgid ""
+msgstr ""
+"Project-Id-Version: MO Booking Dashboard 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"

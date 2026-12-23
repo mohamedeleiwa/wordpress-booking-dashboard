@@ -1,0 +1,22 @@
+.mo-booking{--mo-ink:#17202a;--mo-muted:#5d6d7e;--mo-accent:#0f766e;--mo-accent-dark:#115e59;--mo-border:#d7dee6;--mo-surface:#fff;--mo-error:#b42318;--mo-success:#067647;color:var(--mo-ink);font-family:inherit}
+.mo-booking__form{background:var(--mo-surface);border:1px solid var(--mo-border);border-radius:20px;padding:clamp(1.25rem,3vw,2rem);box-shadow:0 18px 45px rgba(23,32,42,.08)}
+.mo-booking__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.mo-booking__field{margin:0}.mo-booking__field--wide{grid-column:1/-1}
+.mo-booking label{display:block;font-weight:650;margin-bottom:.4rem}
+.mo-booking input,.mo-booking select,.mo-booking textarea{width:100%;box-sizing:border-box;border:1px solid var(--mo-border);border-radius:12px;padding:.8rem .9rem;background:#fff;color:var(--mo-ink);font:inherit}
+.mo-booking input:focus-visible,.mo-booking select:focus-visible,.mo-booking textarea:focus-visible,.mo-booking button:focus-visible{outline:3px solid rgba(15,118,110,.35);outline-offset:2px;border-color:var(--mo-accent)}
+.mo-booking small{color:var(--mo-muted);display:block;margin-top:.35rem}
+.mo-booking__availability{min-height:1.4em;font-weight:600}
+.mo-booking__availability[data-state="available"]{color:var(--mo-success)}
+.mo-booking__availability[data-state="full"],.mo-booking__availability[data-state="closed"]{color:var(--mo-error)}
+.mo-booking__submit{margin-top:1.25rem;border:0;border-radius:999px;background:var(--mo-accent);color:#fff;padding:.9rem 1.5rem;font:inherit;font-weight:750;cursor:pointer;transition:transform .18s ease,background .18s ease}
+.mo-booking__submit:hover{background:var(--mo-accent-dark);transform:translateY(-1px)}
+.mo-booking__privacy{color:var(--mo-muted);font-size:.92rem}
+.mo-booking__notice{border-radius:14px;padding:1rem 1.15rem;margin-bottom:1rem}
+.mo-booking__notice--success{background:#ecfdf3;border:1px solid #abefc6;color:#054f31}
+.mo-booking__notice--error{background:#fef3f2;border:1px solid #fecdca;color:#7a271a}
+.mo-booking__honeypot{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.mo-status{display:inline-block;border-radius:999px;padding:.2rem .6rem;font-weight:700;font-size:.85em;background:#eef2f6}
+.mo-status--confirmed{background:#dcfae6;color:#054f31}.mo-status--cancelled{background:#fee4e2;color:#7a271a}.mo-status--pending{background:#fef0c7;color:#7a4a00}
+@media(max-width:720px){.mo-booking__grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mo-booking__submit{transition:none}.mo-booking__submit:hover{transform:none}}

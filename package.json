@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"name":"wordpress-booking-dashboard","private":true,"scripts":{"check":"node scripts/check.mjs","test":"node scripts/check.mjs"},"type":"module","version":"1.0.0"}

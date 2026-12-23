@@ -1,0 +1,8 @@
+.env
+vendor/
+node_modules/
+.DS_Store
+*.log
+.phpunit.result.cache
+wordpress/
+wp-content/uploads/

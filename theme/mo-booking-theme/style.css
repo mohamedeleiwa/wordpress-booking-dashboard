@@ -1,0 +1,60 @@
+/*
+Theme Name: MO Booking Theme
+Theme URI: https://github.com/mohamedeleiwa/wordpress-booking-dashboard
+Author: Mohamed Eleiwa
+Author URI: https://mohamedeleiwa.github.io/portfolio/
+Description: Polished block theme for salons, clinics and restaurants using the MO Booking Dashboard plugin. Design tokens, service templates, booking page template and accessible patterns.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.1
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: mo-booking-theme
+Tags: block-theme, booking, salon, clinic, restaurant, accessibility-ready
+*/
+
+:root {
+  --mo-ink: #17202a;
+  --mo-muted: #5d6d7e;
+  --mo-accent: #0f766e;
+  --mo-cream: #fbf7ef;
+}
+
+body {
+  background: var(--mo-cream);
+  color: var(--mo-ink);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(15, 118, 110, 0.4);
+  outline-offset: 3px;
+}
+
+.mo-service-card {
+  border: 1px solid #e3ddd0;
+  border-radius: 20px;
+  background: #fff;
+  padding: 1.5rem;
+  box-shadow: 0 14px 35px rgba(23, 32, 42, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mo-service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 45px rgba(23, 32, 42, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

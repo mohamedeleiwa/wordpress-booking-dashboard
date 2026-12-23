@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<ruleset name="MO Booking Dashboard">
+    <description>WordPress Coding Standards for the booking plugin and theme.</description>
+    <file>plugin</file>
+    <file>theme</file>
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <arg name="extensions" value="php"/>
+    <arg name="parallel" value="8"/>
+    <rule ref="WordPress">
+        <exclude name="WordPress.Files.FileName"/>
+        <exclude name="WordPress.NamingConventions.PrefixAllGlobals"/>
+    </rule>
+    <config name="minimum_supported_wp_version" value="6.4"/>
+    <config name="testVersion" value="8.1-"/>
+</ruleset>
