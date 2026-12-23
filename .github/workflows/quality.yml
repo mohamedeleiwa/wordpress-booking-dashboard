@@ -1,0 +1,32 @@
+name: Quality checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install PHP dependencies
+        run: composer install --no-interaction --prefer-dist
+      - name: PHP syntax
+        run: composer lint
+      - name: Unit tests
+        run: composer test
+      - name: WordPress Coding Standards
+        run: composer phpcs
+        continue-on-error: true
+      - name: Static checks
+        run: npm test
