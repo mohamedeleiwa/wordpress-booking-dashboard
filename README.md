@@ -6,7 +6,9 @@ A production-style WordPress booking platform for salons, clinics and restaurant
 
 It includes a custom plugin, a polished block theme, REST availability checks, capacity-safe booking logic, an admin dashboard workflow, email/webhook integrations, Docker local development, unit tests and CI.
 
-> **Honest status:** this is a concept/demo product with fictional demo services. GitHub Pages cannot run WordPress, so there is no hosted live WordPress demo in this repository. Run it locally with Docker or deploy it to staging. The images below are labelled static preview mockups, not live screenshots.
+> **Live demo:** [Open in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https%3A%2F%2Fraw.githubusercontent.com%2Fmohamedeleiwa%2Fwordpress-booking-dashboard%2Fmain%2Fblueprint.json) — boots a real, ephemeral WordPress in your browser with this plugin + theme installed, demo services seeded and the booking page open. Sample data only; the demo resets and sends no real email. You are logged in as admin, so wp-admin (Bookings, Services, Settings) is explorable too.
+>
+> **Honest status:** this is a concept/demo product with fictional demo services. GitHub Pages cannot run WordPress, so the live demo runs on WordPress Playground (WebAssembly + SQLite) instead of a hosted server. For a persistent install, run it locally with Docker or deploy it to staging. The images below are labelled static preview mockups, not live screenshots.
 
 ## Screenshots / static previews
 
